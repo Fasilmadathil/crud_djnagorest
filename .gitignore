@@ -1,0 +1,30 @@
+# --- Python / Django ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.log
+
+# --- Environments (Crucial for security) ---
+.env
+.venv
+venv/
+env/
+ENV/
+
+# --- Databases (Ignore local SQLite for CRUD apps) ---
+db.sqlite3
+db.sqlite3-journal
+
+# --- Static & Media ---
+# Ignore files uploaded by users during testing
+media/
+# Ignore collected static files (they are regenerated on server)
+staticfiles/
+
+# --- Editor / System ---
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
